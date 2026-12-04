@@ -1,0 +1,11 @@
+/**
+ * Decorative face used only on the homepage (.late-add-text).
+ * Enqueued from functions.php when is_front_page() is true.
+ */
+@font-face {
+	font-family: "Permanent Marker";
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url("./permanent-marker-latin-400-normal.woff2") format("woff2");
+}

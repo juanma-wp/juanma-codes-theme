@@ -105,17 +105,84 @@
 				{
 					"fontFamily": "\"Space Grotesk\", ui-sans-serif, system-ui, sans-serif",
 					"name": "Space Grotesk",
-					"slug": "space-grotesk"
+					"slug": "space-grotesk",
+					"fontFace": [
+						{
+							"fontFamily": "Space Grotesk",
+							"fontStyle": "normal",
+							"fontWeight": "400 700",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/space-grotesk-latin-wght-normal.woff2"
+							]
+						}
+					]
 				},
 				{
 					"fontFamily": "\"Archivo Black\", \"Arial Black\", sans-serif",
 					"name": "Archivo Black",
-					"slug": "archivo-black"
+					"slug": "archivo-black",
+					"fontFace": [
+						{
+							"fontFamily": "Archivo Black",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/archivo-black-latin-400-normal.woff2"
+							]
+						}
+					]
 				},
 				{
 					"fontFamily": "\"Space Mono\", ui-monospace, Menlo, Consolas, monospace",
 					"name": "Space Mono",
-					"slug": "space-mono"
+					"slug": "space-mono",
+					"fontFace": [
+						{
+							"fontFamily": "Space Mono",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/space-mono-latin-400-normal.woff2"
+							]
+						},
+						{
+							"fontFamily": "Space Mono",
+							"fontStyle": "normal",
+							"fontWeight": "700",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/space-mono-latin-700-normal.woff2"
+							]
+						}
+					]
+				},
+				{
+					"fontFamily": "\"Atkinson Hyperlegible Next\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+					"name": "Atkinson Hyperlegible Next",
+					"slug": "atkinson-hyperlegible-next",
+					"fontFace": [
+						{
+							"fontFamily": "Atkinson Hyperlegible Next",
+							"fontStyle": "normal",
+							"fontWeight": "400 600",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2"
+							]
+						},
+						{
+							"fontFamily": "Atkinson Hyperlegible Next",
+							"fontStyle": "italic",
+							"fontWeight": "400 600",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/atkinson-hyperlegible-next-latin-wght-italic.woff2"
+							]
+						}
+					]
 				}
 			],
 			"fontSizes": [

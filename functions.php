@@ -27,29 +27,26 @@ add_action(
 	'wp_enqueue_scripts',
 	function () {
 		wp_enqueue_style(
-			'juanmagarrido-fonts',
-			'https://fonts.googleapis.com/css2?family=Archivo+Black&family=Permanent+Marker&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap',
-			array(),
-			null
-		);
-		wp_enqueue_style(
 			'juanmagarrido-style',
 			get_stylesheet_uri(),
-			array( 'juanmagarrido-fonts' ),
+			array(),
 			(string) filemtime( get_stylesheet_directory() . '/style.css' )
 		);
-		// Blog posts: the reading face (Atkinson Hyperlegible Next) and the post styles.
-		if ( is_singular( 'post' ) ) {
+		// Decorative Permanent Marker face, only on the homepage (.late-add-text).
+		if ( is_front_page() ) {
 			wp_enqueue_style(
-				'juanmagarrido-reading-font',
-				'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;1,400;1,600&display=swap',
-				array(),
-				null
+				'juanmagarrido-font-permanent-marker',
+				get_theme_file_uri( 'assets/fonts/permanent-marker.css' ),
+				array( 'juanmagarrido-style' ),
+				(string) filemtime( get_theme_file_path( 'assets/fonts/permanent-marker.css' ) )
 			);
+		}
+		// Blog posts: reading styles (Atkinson is applied here via --font-read).
+		if ( is_singular( 'post' ) ) {
 			wp_enqueue_style(
 				'juanmagarrido-post',
 				get_theme_file_uri( 'assets/post.css' ),
-				array( 'juanmagarrido-style', 'juanmagarrido-reading-font' ),
+				array( 'juanmagarrido-style' ),
 				(string) filemtime( get_theme_file_path( 'assets/post.css' ) )
 			);
 			// Table of contents: floating copy + current-section highlight (inc/toc.php).
@@ -71,18 +68,25 @@ add_action(
 	}
 );
 
-add_filter(
-	'style_loader_tag',
-	function ( $tag, $handle ) {
-		if ( 'juanmagarrido-fonts' !== $handle ) {
-			return $tag;
+/**
+ * Preload the LCP typefaces: Archivo Black (headings / desktop LCP)
+ * and Space Grotesk (body and the homepage lead / mobile LCP).
+ */
+add_action(
+	'wp_head',
+	function () {
+		$files = array(
+			'archivo-black-latin-400-normal.woff2',
+			'space-grotesk-latin-wght-normal.woff2',
+		);
+		foreach ( $files as $file ) {
+			printf(
+				'<link rel="preload" href="%s" as="font" type="font/woff2" crossorigin>' . "\n",
+				esc_url( get_theme_file_uri( 'assets/fonts/' . $file ) )
+			);
 		}
-		$preconnect  = "<link rel='preconnect' href='https://fonts.googleapis.com'>\n";
-		$preconnect .= "<link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>\n";
-		return $preconnect . $tag;
 	},
-	10,
-	2
+	1
 );
 
 add_action(
