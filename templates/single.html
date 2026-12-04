@@ -1,0 +1,68 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+<!-- wp:group {"tagName":"main","className":"page-shell","layout":{"type":"default"}} -->
+<main id="main" class="wp-block-group page-shell">
+	<!-- wp:group {"tagName":"article","className":"wrap page-main post-single","layout":{"type":"default"}} -->
+	<article class="wp-block-group wrap page-main post-single">
+		<!-- wp:paragraph {"className":"post-back"} -->
+		<p class="post-back"><a href="/articles/">← All articles</a></p>
+		<!-- /wp:paragraph -->
+		<!-- wp:group {"className":"post-meta","layout":{"type":"flex","flexWrap":"wrap"}} -->
+		<div class="wp-block-group post-meta">
+			<!-- wp:post-date {"format":"M j, Y"} /-->
+			<!-- wp:post-terms {"term":"category","separator":" "} /-->
+		</div>
+		<!-- /wp:group -->
+		<!-- wp:post-title {"level":1,"className":"page-heading post-heading"} /-->
+		<!-- wp:post-featured-image {"aspectRatio":"16/9","className":"post-hero"} /-->
+		<!-- wp:post-content {"className":"post-body"} /-->
+		<!-- wp:post-terms {"term":"post_tag","prefix":"Tags: ","separator":" ","className":"post-tags"} /-->
+		<!-- wp:group {"className":"post-engage","layout":{"type":"default"}} -->
+		<div class="wp-block-group post-engage">
+			<!-- wp:heading {"level":2,"className":"post-engage-title"} -->
+			<h2 class="wp-block-heading post-engage-title">Share this:</h2>
+			<!-- /wp:heading -->
+			<!-- wp:jetpack/sharing-buttons {"styleType":"icon","className":"is-style-icon"} -->
+			<ul class="wp-block-jetpack-sharing-buttons has-normal-icon-size jetpack-sharing-buttons__services-list is-style-icon" id="jetpack-sharing-serivces-list"><!-- wp:jetpack/sharing-button {"service":"linkedin","label":"LinkedIn"} /--><!-- wp:jetpack/sharing-button {"service":"mastodon","label":"Mastodon"} /--><!-- wp:jetpack/sharing-button {"service":"bluesky","label":"Bluesky"} /--><!-- wp:jetpack/sharing-button {"service":"x","label":"X"} /--><!-- wp:jetpack/sharing-button {"service":"facebook","label":"Facebook"} /--><!-- wp:jetpack/sharing-button {"service":"reddit","label":"Reddit"} /--><!-- wp:jetpack/sharing-button {"service":"threads","label":"Threads"} /--><!-- wp:jetpack/sharing-button {"service":"tumblr","label":"Tumblr"} /--></ul>
+			<!-- /wp:jetpack/sharing-buttons -->
+			<!-- wp:heading {"level":2,"className":"post-engage-title"} -->
+			<h2 class="wp-block-heading post-engage-title">Like this:</h2>
+			<!-- /wp:heading -->
+			<!-- wp:jetpack/like /-->
+		</div>
+		<!-- /wp:group -->
+		<!-- wp:group {"className":"post-nav","layout":{"type":"flex","justifyContent":"space-between","flexWrap":"wrap"}} -->
+		<div class="wp-block-group post-nav">
+			<!-- wp:post-navigation-link {"type":"previous","label":"Older","showTitle":true,"arrow":"arrow"} /-->
+			<!-- wp:post-navigation-link {"label":"Newer","showTitle":true,"arrow":"arrow"} /-->
+		</div>
+		<!-- /wp:group -->
+		<!-- wp:comments {"className":"post-comments"} -->
+		<div class="wp-block-comments post-comments">
+			<!-- wp:comments-title {"level":2} /-->
+			<!-- wp:comment-template -->
+				<!-- wp:group {"className":"comment-card","layout":{"type":"default"}} -->
+				<div class="wp-block-group comment-card">
+					<!-- wp:group {"className":"comment-meta","layout":{"type":"flex","flexWrap":"wrap"}} -->
+					<div class="wp-block-group comment-meta">
+						<!-- wp:avatar {"size":40} /-->
+						<!-- wp:comment-author-name /-->
+						<!-- wp:comment-date {"format":"M j, Y"} /-->
+					</div>
+					<!-- /wp:group -->
+					<!-- wp:comment-content /-->
+					<!-- wp:comment-reply-link /-->
+				</div>
+				<!-- /wp:group -->
+			<!-- /wp:comment-template -->
+			<!-- wp:comments-pagination -->
+				<!-- wp:comments-pagination-previous /-->
+				<!-- wp:comments-pagination-next /-->
+			<!-- /wp:comments-pagination -->
+			<!-- wp:post-comments-form /-->
+		</div>
+		<!-- /wp:comments -->
+	</article>
+	<!-- /wp:group -->
+</main>
+<!-- /wp:group -->
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

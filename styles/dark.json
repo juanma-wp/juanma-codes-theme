@@ -1,0 +1,37 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Dark",
+  "settings": {
+    "color": {
+      "palette": [
+        { "slug": "ink", "color": "#f5f5f0", "name": "Ink" },
+        { "slug": "ink-soft", "color": "#c4c4bc", "name": "Ink soft" },
+        { "slug": "paper", "color": "#141414", "name": "Paper" },
+        { "slug": "paper-soft", "color": "#1f1f1f", "name": "Card" },
+        { "slug": "rule", "color": "#f5f5f0", "name": "Rule" },
+        { "slug": "accent", "color": "#ff5ca8", "name": "Pink" },
+        { "slug": "primary", "color": "#ff5ca8", "name": "Primary (Talks)" },
+        { "slug": "lime", "color": "#c7f464", "name": "Lime (Articles)" },
+        { "slug": "sky", "color": "#7dd3fc", "name": "Sky (Milestones)" },
+        { "slug": "orange", "color": "#ff8a3d", "name": "Orange (Roles)" },
+        { "slug": "violet", "color": "#b79cff", "name": "Violet (Docs)" },
+        { "slug": "yellow", "color": "#ffe14d", "name": "Yellow" }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#141414",
+      "text": "#f5f5f0"
+    },
+    "elements": {
+      "link": {
+        "color": { "text": "inherit" }
+      },
+      "button": {
+        "color": { "background": "#c7f464", "text": "#000000" }
+      }
+    }
+  }
+}
